@@ -1,0 +1,32 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "v1.0.0 - Pack by Mittens4all - Detect Hunger",
+        "name": "Detect Hunger",
+        "uuid": "e4aed12e-45ca-4f5a-ba1e-2006d305f87e",
+        "version": [ 1, 0, 0 ],
+        "min_engine_version": [ 1, 21, 100 ]
+    },
+    "modules": [
+        {
+            "description": "Scripts Module",
+            "type": "script",
+            "language": "javascript",
+            "uuid": "8d1e9598-0308-492b-b63b-3464cb85037a",
+            "entry": "scripts/main.js",
+            "version": [ 1, 0, 0 ]
+        }
+    ],
+    "dependencies": [ 
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.1.0"
+        }
+    ],
+    "metadata": {
+        "authors": [ "mittens4all" ],
+        "license": "MIT",
+        "url": "https://github.com/mittens4all/",
+        "product_type": "addon"
+    }
+}
